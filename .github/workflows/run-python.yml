@@ -1,3 +1,4 @@
+
 name: Run Diabetes Project
 
 on:
@@ -25,3 +26,10 @@ jobs:
       - name: Run project
         run: |
           python diabetes_analysis_complete.py
+
+      - name: Upload charts
+        uses: actions/upload-artifact@v4
+        with:
+          name: Diabetes-Charts
+          path: charts/
+          if-no-files-found: error
