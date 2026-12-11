@@ -1,45 +1,71 @@
 # Diabetes Data Analysis
 
-A classroom data-analysis and machine-learning project using the Diabetes Health Indicators dataset (BRFSS 2015).
+## Project Overview
+This project analyzes diabetes-related health data using Python and Machine Learning techniques.
 
-## Project overview
+The main goal is to explore health-related factors and build a Decision Tree classification model to predict diabetes status.
 
-This project explores 253,680 survey records and 22 columns, performs descriptive analysis and visualizations, studies correlations, and trains a Decision Tree classifier to predict the dataset's diabetes indicator.
+## Dataset
+- Total Records: 253,680
+- Total Features: 22
+- Missing Values: 0
+- Duplicate Records: 24,206
 
-## Files
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
 
-- `diabetes.csv` — dataset used by the notebook.
-- `Diabetes_Data_Analysis.ipynb` — complete step-by-step analysis with code and executed outputs.
-- `diabetes_analysis.py` — a compact Python script for running a basic version of the analysis.
-- `Diabetes_Project_Report.pdf` — summary report with model metrics and conclusions.
+## Data Analysis
+The project includes:
+- Dataset exploration
+- Diabetes distribution analysis
+- BMI distribution visualization
+- BMI comparison by diabetes status
+- Feature correlation heatmap
 
-## Run the notebook
+## Machine Learning Model
+**Algorithm:** Decision Tree Classifier
 
-1. Install Python 3.
-2. Install the required libraries:
+**Maximum Depth:** 5
 
-   ```bash
-   pip install pandas numpy matplotlib scikit-learn jupyter
-   ```
+**Selected Features:**
+- BMI
+- High Blood Pressure
+- High Cholesterol
+- Physical Activity
+- Age
 
-3. Keep `diabetes.csv` in the same folder as `Diabetes_Data_Analysis.ipynb`.
-4. Start Jupyter:
+## Model Performance
 
-   ```bash
-   jupyter notebook
-   ```
+| Metric | Score |
+|---|---:|
+| Accuracy | 65.42% |
+| Precision | 25.85% |
+| Recall | 79.33% |
+| F1 Score | 39.00% |
 
-5. Open `Diabetes_Data_Analysis.ipynb` and run the cells from top to bottom.
+## Visualizations
+The notebook includes:
+- Diabetes Class Distribution
+- BMI Distribution
+- BMI Boxplot
+- Feature Correlation Heatmap
+- Confusion Matrix
+- Decision Tree Visualization
+- Feature Importance
 
-## Method
+## Project Files
+- `Diabetes_Analysis.ipynb` – Main analysis notebook
+- `diabetes.csv` – Dataset
+- `Diabetes_Project_Report.pdf` – Project report
+- `requirements.txt` – Required Python libraries
 
-- Inspect the dataset and check missing and duplicate records.
-- Explore Age, BMI, HighBP, HighChol, and PhysActivity.
-- Create a bar chart, histogram, box plot, and correlation heatmap.
-- Split the data into 80% training and 20% testing with stratification.
-- Train a Decision Tree classifier (`max_depth=5`, `class_weight="balanced"`).
-- Evaluate with Accuracy, Precision, Recall, F1-score, and a confusion matrix.
+## Disclaimer
+This project is for educational and data analysis purposes only. It is not intended for medical diagnosis.
 
-## Important note
-
-This is an educational machine-learning project. Its predictions are not a medical diagnosis and must not be used for clinical decisions. Correlation and feature importance do not prove causation.
+## Author
+Alireza Ghorbani
