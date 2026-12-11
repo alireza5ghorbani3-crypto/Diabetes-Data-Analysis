@@ -1,0 +1,27 @@
+name: Run Diabetes Project
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  run-project:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: |
+          pip install pandas numpy matplotlib scikit-learn
+
+      - name: Run project
+        run: |
+          python diabetes_analysis_complete.py
